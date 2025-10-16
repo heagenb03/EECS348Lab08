@@ -8,7 +8,7 @@ int main() { // Main function
     int score; // Variable to hold the NFL score
     printf("Enter the NFL score (Enter 1 to stop): "); // Prompt user for input
     scanf("%d", &score); // Read the input score
-    while (score != 1) { // Loop until user enters 1
+    while (score != 1 || score < 0) { // Loop until user enters 1 / negative input
         for (int i = 0; i <= score / 2; i++) { // Loop for safeties
             for (int j = 0; j <= score / 3; j++) { // Loop for 3pt FGs
                 for (int k = 0; k <= score / 6; k++) { // Loop for TDs
